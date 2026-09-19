@@ -1,0 +1,6 @@
+{
+  "name": "DXF Datatype",
+  "icon": "\ud83d\udcd0",
+  "description": "DXF file parsing and storage.",
+  "app": "index.html"
+}
