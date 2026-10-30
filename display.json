@@ -2,7 +2,7 @@
   "name": "DXF Datatype",
   "icon": "📐",
   "description": "DXF drawings: opens the CAD editor (EDITORS.CAD.Like.audio) that reads and exports DXF.",
-  "app": "Code/dist/index.html",
+  "app": "APK:Softapps/DATATYPE/DATATYPE.DXF/Code/dist/index.html",
   "entry": "Code/dist/index.html",
   "tech": "web"
 }
