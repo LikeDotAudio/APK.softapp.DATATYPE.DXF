@@ -1,6 +1,8 @@
 {
   "name": "DXF Datatype",
-  "icon": "\ud83d\udcd0",
-  "description": "DXF file parsing and storage.",
-  "app": "index.html"
+  "icon": "📐",
+  "description": "DXF drawings: opens the CAD editor (EDITORS.CAD.Like.audio) that reads and exports DXF.",
+  "app": "Code/dist/index.html",
+  "entry": "Code/dist/index.html",
+  "tech": "web"
 }
