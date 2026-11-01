@@ -23,3 +23,6 @@
 - **A check that the target exists** — `SRC/check.sh`: the `app` equals the CAD editor's own `display.json` `app`, the page exists in the checkout, and with a bench URL the portal answers 200. Verified: ok.
 - **The CAD editor's stable entry** — EDITORS.CAD.Like.audio already declares `app: APK:Softapps/EDITORS/EDITORS.CAD.Like.audio/dist/index.html` in its own `display.json`; this datatype references exactly that, and the check fails if they drift.
 - **WS-07 accent (from the SDK/contracts audit)** — the matches were in the CAD editor's source, reached only through the removed `Code` link; this repository carries no code. The CAD editor fixed its own (EDITORS.CAD.Like.audio `1ccb26f`, "the accent is never spelled in src/").
+
+## Releases
+- **Released `2.0.0`, tag `v2.0.0`** (2026-11-01, ROAD-3452, the owner's V2) — no SDK pin; every manifest says 2.0.0; GitHub release `v2.0.0`.
