@@ -17,6 +17,12 @@
   A `DATABASE.server.SQL` rebuild is no longer needed for Softapps since PLAN-3421.01. Commit in
   this repository, then bump the submodule pointer in APK.audio.
 
+## Delivered 2026-11-04
+
+From this repository's own commits (the commit message is the record):
+
+- fix(DATATYPE.DXF): a common mistake prints what to do, not a traceback (ROAD-3522) (`863b650`)
+
 ## Delivered from the 2026-10-30 audit
 
 - **No symlink into a sibling repo** — the tracked `Code -> ../../EDITORS/EDITORS.CAD.Like.audio` link is deleted; `display.json` `app` is the CAD editor's portal path `APK:Softapps/EDITORS/EDITORS.CAD.Like.audio/dist/index.html` (no `entry`), so the tile opens the editor through the portal. The OS's generated `project-apps.json` picks it up on its next regeneration (root, handoff filed).
