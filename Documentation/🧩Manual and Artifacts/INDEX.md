@@ -8,5 +8,6 @@ How to use it and how it is built.
 | Page | What |
 |---|---|
 | [ARCHITECTURE.md](ARCHITECTURE.md) | DATATYPE.DXF architecture |
+| [INTERFACES.md](INTERFACES.md) | APK.softapp.DATATYPE.DXF — interfaces and deployment |
 | [SMOKE.md](SMOKE.md) | Smoke test — DATATYPE.DXF |
 <!-- /wiki:index -->
