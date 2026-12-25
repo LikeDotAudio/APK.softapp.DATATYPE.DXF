@@ -42,4 +42,4 @@ Figure 1. The CAD editor page that the tile opens, shown from its published buil
 ## Limits
 
 - The repository does not read DXF itself.
-- A DXF that carries a SPICE deck is read by the SPICE converter, not by this tile.
+- The SPICE converter reads a DXF that carries a SPICE deck. This tile does not read it.
