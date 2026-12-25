@@ -3,7 +3,7 @@
 ## Using it
 
 The OS lists Softapps from `PODS/POD.THIN/OS/system/project-apps.json`, which `walk_project()`
-(`PODS/POD.THIN/WEB.OsApi/SRC/server.py:3842`) builds from the checkout. Under Softapps that walker
+(`PODS/POD.THIN/WEB.OsApi/SRC/osapi/apps.py`) builds from the checkout. Under Softapps that walker
 reads `name`, `icon` and `description` from `display.json` and opens `entry`, or the first entry
 file it finds (`APP_ENTRY_MARKERS`); `place_app` carries a portal-path `app` (`APK:...`) onto the node and the Launch Pad frames it (`OS.projectAppUrl`).
 `display.json` declares no `entry` and `app: APK:Softapps/EDITORS/EDITORS.CAD.Like.audio/dist/index.html`,

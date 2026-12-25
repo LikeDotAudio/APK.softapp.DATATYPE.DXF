@@ -7,9 +7,9 @@ entry, so the DXF handling lives in one place and is referenced here rather than
 
 ## The rules it keeps
 
-1. **A datatype names itself.** `display.json` gives the name, icon and description the OS lists it by.
+1. **A datatype names itself.** `display.json:2` gives the name, icon and description the OS lists it by.
 2. **One DXF implementation, referenced by its published entry.** `display.json` `app` is the CAD
-   editor's own declared `app`; `SRC/check.sh` fails when the two differ or the page is gone. No
+   editor's own declared `app`; `SRC/check.sh:65` fails when the two differ or the page is gone. No
    symlink and no path into the editor's checkout (the tracked `Code` link was removed 2026-10-30).
 
 ## Where it breaks them
