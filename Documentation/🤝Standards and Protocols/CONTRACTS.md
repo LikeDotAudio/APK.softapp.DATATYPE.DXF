@@ -22,3 +22,16 @@ A lone clone, without the CAD editor beside it, prints `skip` (`SRC/check.sh:71`
 ## Outside standard
 
 DXF, the Autodesk drawing exchange format. The reader and writer live in the CAD editor, not here.
+
+## Command line and output of `SRC/check.sh`
+
+| Item | Contract | Kept by |
+|---|---|---|
+| Argument 1 (optional) | portal base URL; a trailing `/` is removed | `SRC/check.sh:73` |
+| Exit status | 0 when every check that ran passed; 1 on a failure | `SRC/check.sh:62` |
+| Output lines | `ok: ...` and `skip: ...` on stdout; `FAIL: ...` for a failure | `SRC/check.sh:69` |
+| Shared problem text | imports `apkaudio_contracts.problems` (installed, or found under a parent `contracts/python`); without it, prints a short line with the code | `SRC/check.sh:18` |
+
+## Audit coverage
+
+Audit of 2026-12-24. Read: `SRC/check.sh`, `display.json`, `README.md`. These are all the first-party files of this repository outside `Documentation/`.
